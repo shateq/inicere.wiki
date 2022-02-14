@@ -7,5 +7,6 @@ This wiki will be an introduction to using the library and collection of practic
 
 ***
 ## Contributing
-Project cleaves to latest Java features and does not stand out by new code style
-Detailed information on how to contribute to the project can 
+Project cleaves to latest Java features and does not stand out by new code style.
+
+Information on how to contribute can be found here, [CONTRIBUTING.md](https://github.com/shateq/inicere/blob/dev/.github/CONTRIBUTING.md)
